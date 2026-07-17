@@ -1,0 +1,81 @@
+  epoch 1/20 — mean E_PC: 26.8982 — test accuracy: 49.04%
+  epoch 2/20 — mean E_PC: 21.1342 — test accuracy: 49.33%
+  epoch 3/20 — mean E_PC: 18.7955 — test accuracy: 50.25%
+  epoch 4/20 — mean E_PC: 16.6565 — test accuracy: 50.96%
+  epoch 5/20 — mean E_PC: 14.9093 — test accuracy: 51.73%
+  epoch 6/20 — mean E_PC: 13.4805 — test accuracy: 51.95%
+  epoch 7/20 — mean E_PC: 12.2971 — test accuracy: 52.28%
+  epoch 8/20 — mean E_PC: 11.3140 — test accuracy: 52.27%
+  epoch 9/20 — mean E_PC: 10.4961 — test accuracy: 52.50%
+  epoch 10/20 — mean E_PC: 9.8124 — test accuracy: 52.54%
+  epoch 11/20 — mean E_PC: 9.2357 — test accuracy: 52.59%
+  epoch 12/20 — mean E_PC: 8.7437 — test accuracy: 52.47%
+  epoch 13/20 — mean E_PC: 8.3186 — test accuracy: 52.45%
+  epoch 14/20 — mean E_PC: 7.9467 — test accuracy: 52.44%
+  for test inference 20
+
+Training on cuda for 30 epochs...
+  epoch 1/30 — mean E_PC: 26.8982 — test accuracy: 49.86%
+  epoch 2/30 — mean E_PC: 21.1342 — test accuracy: 50.29%
+  epoch 3/30 — mean E_PC: 18.7955 — test accuracy: 51.35%
+  epoch 4/30 — mean E_PC: 16.6565 — test accuracy: 52.04%
+  epoch 5/30 — mean E_PC: 14.9093 — test accuracy: 52.69%
+  epoch 6/30 — mean E_PC: 13.4805 — test accuracy: 53.05%
+  epoch 7/30 — mean E_PC: 12.2971 — test accuracy: 53.34%
+  epoch 8/30 — mean E_PC: 11.3140 — test accuracy: 53.27%
+  epoch 9/30 — mean E_PC: 10.4961 — test accuracy: 53.41%
+  epoch 10/30 — mean E_PC: 9.8124 — test accuracy: 53.29%
+  epoch 11/30 — mean E_PC: 9.2357 — test accuracy: 53.13%
+  epoch 12/30 — mean E_PC: 8.7437 — test accuracy: 52.97%
+  epoch 13/30 — mean E_PC: 8.3186 — test accuracy: 52.98%
+  epoch 14/30 — mean E_PC: 7.9467 — test accuracy: 52.82%
+  epoch 15/30 — mean E_PC: 7.6177 — test accuracy: 52.76%
+  epoch 16/30 — mean E_PC: 7.3235 — test accuracy: 52.62%
+  epoch 17/30 — mean E_PC: 7.0583 — test accuracy: 52.53%
+  epoch 18/30 — mean E_PC: 6.8176 — test accuracy: 52.58%
+  epoch 19/30 — mean E_PC: 6.5978 — test accuracy: 52.52%
+  epoch 20/30 — mean E_PC: 6.3962 — test accuracy: 52.37%
+training inference 20
+  Training on cuda for 20 epochs...
+  epoch 1/20 — mean E_PC: 28.4689 — test accuracy: 49.90%
+  epoch 2/20 — mean E_PC: 24.1491 — test accuracy: 50.10%
+  epoch 3/20 — mean E_PC: 23.2683 — test accuracy: 50.75%
+  epoch 4/20 — mean E_PC: 22.1690 — test accuracy: 51.38%
+  epoch 5/20 — mean E_PC: 20.8677 — test accuracy: 52.40%
+  epoch 6/20 — mean E_PC: 19.5194 — test accuracy: 53.02%
+  epoch 7/20 — mean E_PC: 18.2567 — test accuracy: 53.53%
+  epoch 8/20 — mean E_PC: 17.1334 — test accuracy: 53.75%
+  epoch 9/20 — mean E_PC: 16.1467 — test accuracy: 54.23%
+  epoch 10/20 — mean E_PC: 15.2724 — test accuracy: 54.55%
+  epoch 11/20 — mean E_PC: 14.4881 — test accuracy: 54.63%
+  epoch 12/20 — mean E_PC: 13.7780 — test accuracy: 54.70%
+  epoch 13/20 — mean E_PC: 13.1333 — test accuracy: 54.69%
+  epoch 14/20 — mean E_PC: 12.5469 — test accuracy: 54.60%
+  epoch 15/20 — mean E_PC: 12.0135 — test accuracy: 54.71%
+  epoch 16/20 — mean E_PC: 11.5275 — test accuracy: 54.53%
+  epoch 17/20 — mean E_PC: 11.0854 — test accuracy: 54.46%
+  epoch 18/20 — mean E_PC: 10.6826 — test accuracy: 54.41%
+  epoch 19/20 — mean E_PC: 10.3154 — test accuracy: 54.28%
+  epoch 20/20 — mean E_PC: 9.9796 — test accuracy: 54.04%
+  training inference 10
+   epoch 1/20 — mean E_PC: 28.9558 — test accuracy: 49.95%
+  epoch 2/20 — mean E_PC: 25.0272 — test accuracy: 50.06%
+  epoch 3/20 — mean E_PC: 24.5748 — test accuracy: 50.57%
+  epoch 4/20 — mean E_PC: 24.0248 — test accuracy: 50.86%
+  epoch 5/20 — mean E_PC: 23.3159 — test accuracy: 51.79%
+  epoch 6/20 — mean E_PC: 22.4591 — test accuracy: 52.25%
+  epoch 7/20 — mean E_PC: 21.5001 — test accuracy: 52.90%
+  epoch 8/20 — mean E_PC: 20.5058 — test accuracy: 53.16%
+  epoch 9/20 — mean E_PC: 19.5362 — test accuracy: 53.76%
+  epoch 10/20 — mean E_PC: 18.6288 — test accuracy: 54.14%
+  epoch 11/20 — mean E_PC: 17.7998 — test accuracy: 54.56%
+  epoch 12/20 — mean E_PC: 17.0482 — test accuracy: 54.75%
+  epoch 13/20 — mean E_PC: 16.3660 — test accuracy: 54.71%
+  epoch 14/20 — mean E_PC: 15.7411 — test accuracy: 54.82%
+  epoch 15/20 — mean E_PC: 15.1638 — test accuracy: 54.86%
+  epoch 16/20 — mean E_PC: 14.6260 — test accuracy: 54.96%
+  epoch 17/20 — mean E_PC: 14.1238 — test accuracy: 54.92%
+  epoch 18/20 — mean E_PC: 13.6534 — test accuracy: 54.87%
+  epoch 19/20 — mean E_PC: 13.2125 — test accuracy: 54.81%
+  epoch 20/20 — mean E_PC: 12.7987 — test accuracy: 54.73%
+  training inference 7
